@@ -54,7 +54,6 @@ aside {
     padding: 1em;
     font-size: medium;
     margin-right: 10px;
-    border-radius: 20px;
 }
 
 main {
@@ -62,7 +61,6 @@ main {
     flex: 1;
     width: 80%;
     padding: 2rem;
-    border-radius: 20px;
 }
 
 #navbar {
@@ -84,8 +82,7 @@ footer {
     padding: 10px;
     text-align: center;
     margin-top: 10px;
-    border-radius: 20px;
-}
+b}
 
 #header {
     display: none;
