@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const markdownInput = document.getElementById("markdown-input");
   const preview = document.getElementById("preview");
 
-    function updatePreview() {
+  function updatePreview() {
     const markdownText = markdownInput.value;
     const html = marked.parse(markdownText);
 
