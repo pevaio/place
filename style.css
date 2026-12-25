@@ -170,3 +170,26 @@ iframe {
     display: none;
   }
 }
+
+/* STATUS CAFE */
+
+#statuscafe {
+  padding: .5em;
+  background-color: #000;
+  color: #00b3b9;
+  border: 1px solid midnightblue;
+  text-transform: lowercase;
+  font-family: "Roboto Slab", monospace;
+}
+#statuscafe-username {
+  margin: 0.5em 0 .5em 0;
+  color: #00b3b9;
+}
+#statuscafe-content {
+  margin: 0 1em 0.5em 1em;
+  color: #00b3b9;
+}
+
+#status-title {
+  font-size: 150%;
+}
