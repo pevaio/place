@@ -54,6 +54,7 @@ aside {
   background-color: #00b3b9;
   color: #000000;
   flex: 0 0 250px;
+  height: 100%;
   padding: 1em;
   font-size: medium;
   margin-right: 10px;
@@ -161,13 +162,6 @@ table, th, td {
     padding: 10px;
     margin: 0 auto 10px auto;
     width: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    width: 100%;
-    margin: 0;
-    z-index: 1000;
   }
 
   body {
@@ -177,7 +171,6 @@ table, th, td {
     padding: 0;
     display: block; /* tira o flex que tava bagunçando o container */
     min-height: 100dvh;
-    padding-top: 70px;
   }
 
   #container {
@@ -217,7 +210,7 @@ table, th, td {
   }
 }
 
-#contact-list {
+ul {
   list-style: none;
   padding-left: 0;
 }
